@@ -29,5 +29,8 @@
 	"devDependencies": {
 		"prettier": "3.4.2",
 		"version-bump-prompt": "6.1.0"
+	},
+	"resolutions": {
+		"**/external-editor/tmp": "^0.2.6"
 	}
 }
